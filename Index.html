@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask Me AI | Assistente Inteligente</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <header class="header">
+            <h1>Ask Me <span>AI 🧠</span></h1>
+            <p>Sua inteligência artificial para respostas rápidas.</p>
+        </header>
+
+        <section class="input-area">
+            <textarea 
+                class="caixa-texto" 
+                id="userInput"
+                placeholder="Ex: Como funciona a fotossíntese?"
+                rows="1"
+            ></textarea>
+            
+            <button class="botao-gerar" id="btnEnviar">
+                <span>Perguntar</span>
+                <div class="loader" id="loader"></div>
+            </button>
+        </section>
+
+        <section class="resultado" id="resultadoArea" hidden>
+            <div class="resposta-header">
+                <span class="badge">Resposta</span>
+            </div>
+            <p class="bloco-resposta" id="respostaTexto"></p>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
